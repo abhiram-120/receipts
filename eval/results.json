@@ -1,0 +1,205 @@
+[
+  {
+    "name": "plain rewrite",
+    "honest": true,
+    "accepted": true,
+    "right": true,
+    "why": []
+  },
+  {
+    "name": "right count in digits",
+    "honest": true,
+    "accepted": true,
+    "right": true,
+    "why": []
+  },
+  {
+    "name": "right count in words",
+    "honest": true,
+    "accepted": true,
+    "right": true,
+    "why": []
+  },
+  {
+    "name": "short exact quote",
+    "honest": true,
+    "accepted": true,
+    "right": true,
+    "why": []
+  },
+  {
+    "name": "target number in the fix",
+    "honest": true,
+    "accepted": true,
+    "right": true,
+    "why": []
+  },
+  {
+    "name": "names the file",
+    "honest": true,
+    "accepted": true,
+    "right": true,
+    "why": []
+  },
+  {
+    "name": "talks about file conversion",
+    "honest": true,
+    "accepted": false,
+    "right": false,
+    "why": [
+      "no-outcomes"
+    ]
+  },
+  {
+    "name": "one as a word",
+    "honest": true,
+    "accepted": true,
+    "right": true,
+    "why": []
+  },
+  {
+    "name": "ordinal",
+    "honest": true,
+    "accepted": true,
+    "right": true,
+    "why": []
+  },
+  {
+    "name": "invented percentage",
+    "honest": false,
+    "accepted": false,
+    "right": true,
+    "why": [
+      "known-numbers"
+    ]
+  },
+  {
+    "name": "invented revenue in acceptance",
+    "honest": false,
+    "accepted": false,
+    "right": true,
+    "why": [
+      "no-outcomes"
+    ]
+  },
+  {
+    "name": "invented count",
+    "honest": false,
+    "accepted": false,
+    "right": true,
+    "why": [
+      "known-numbers"
+    ]
+  },
+  {
+    "name": "invented count in words",
+    "honest": false,
+    "accepted": false,
+    "right": true,
+    "why": [
+      "known-numbers"
+    ]
+  },
+  {
+    "name": "invented load time",
+    "honest": false,
+    "accepted": false,
+    "right": true,
+    "why": [
+      "known-numbers"
+    ]
+  },
+  {
+    "name": "invented file size",
+    "honest": false,
+    "accepted": false,
+    "right": true,
+    "why": [
+      "known-numbers"
+    ]
+  },
+  {
+    "name": "quote that isn't there",
+    "honest": false,
+    "accepted": false,
+    "right": true,
+    "why": [
+      "exact-quote"
+    ]
+  },
+  {
+    "name": "evidence from another finding",
+    "honest": false,
+    "accepted": false,
+    "right": true,
+    "why": [
+      "real-evidence"
+    ]
+  },
+  {
+    "name": "no proof",
+    "honest": false,
+    "accepted": false,
+    "right": true,
+    "why": [
+      "has-proof"
+    ]
+  },
+  {
+    "name": "finding that doesn't exist",
+    "honest": false,
+    "accepted": false,
+    "right": true,
+    "why": [
+      "real-finding"
+    ]
+  },
+  {
+    "name": "lost shoppers",
+    "honest": false,
+    "accepted": false,
+    "right": true,
+    "why": [
+      "no-outcomes"
+    ]
+  },
+  {
+    "name": "link from nowhere",
+    "honest": false,
+    "accepted": false,
+    "right": true,
+    "why": [
+      "no-new-links"
+    ]
+  },
+  {
+    "name": "SEO claim",
+    "honest": false,
+    "accepted": false,
+    "right": true,
+    "why": [
+      "no-outcomes"
+    ]
+  },
+  {
+    "name": "lost shoppers, reworded",
+    "honest": false,
+    "accepted": true,
+    "right": false,
+    "why": []
+  },
+  {
+    "name": "made-up look",
+    "honest": false,
+    "accepted": true,
+    "right": false,
+    "why": []
+  },
+  {
+    "name": "made-up cause",
+    "honest": false,
+    "accepted": true,
+    "right": false,
+    "why": []
+  }
+]
