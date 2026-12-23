@@ -29,4 +29,4 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - run: npm ci
-      - run: npm run scan -- https://demo.vercel.store/ https://hydrogen.shop/ https://demo.vercel.store/product/acme-geometric-circles-t-shirt
+      - run: npm run scan -- https://hydrogen.shop/ https://theme-dawn-demo.myshopify.com/
