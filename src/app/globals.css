@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-desk: #dfe4e6;
+  --color-slip: #ffffff;
+  --color-ink: #16211f;
+  --color-faded: #566461;
+  --color-rule: #b9c3c4;
+  --color-pass: #0b6b45;
+  --color-stop: #b3261e;
+  --font-sans: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --font-till: ui-monospace, "SF Mono", "Cascadia Mono", "Liberation Mono", monospace;
+}
+
+body { background: var(--color-desk); color: var(--color-ink); }
+:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 2px; }
+
+/* The torn edge of a till receipt. */
+.slip {
+  background: var(--color-slip);
+  --tooth: 10px;
+  padding-bottom: calc(var(--tooth) + 1.25rem);
+  mask:
+    conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% 100% / var(--tooth) 51% repeat-x,
+    linear-gradient(#000 0 0) top / 100% calc(100% - var(--tooth)) no-repeat;
+}
