@@ -54,7 +54,7 @@ npm install
 npm run dev            # http://localhost:3000, no key needed
 npm test               # 50 unit tests
 npm run eval           # the table above
-npm run scan -- https://demo.vercel.store/
+npm run scan -- https://hydrogen.shop/
 npm run build && npm run e2e   # browser tests, needs Chrome
 ```
 
