@@ -1,0 +1,32 @@
+name: tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm test
+      - run: npm run eval
+      - run: npm run build
+      - run: npm run typecheck
+      - run: npm run e2e
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    # Someone else's site can change or be down, so this never fails the build.
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run scan -- https://demo.vercel.store/ https://hydrogen.shop/ https://demo.vercel.store/product/acme-geometric-circles-t-shirt
